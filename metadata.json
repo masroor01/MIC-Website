@@ -1,0 +1,6 @@
+{
+  "name": "Market Intelligence Cell, SKUAST-Kashmir",
+  "description": "Institutional dashboard and web portal of the Market Intelligence Cell (MIC) at SKUAST-Kashmir, establishing real-time agricultural data pipelines, price forecasting, and market insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
